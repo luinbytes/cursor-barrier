@@ -6,6 +6,7 @@
 Follow [.github/WORKFLOW.md](.github/WORKFLOW.md), Lu's one workflow for every repo. This repo's values:
 
 - Release and integration branch: `master`. Open PRs against `master`.
-- Required CI checks: none. The local gate described in this repo is the bar.
+- Required CI checks: none.
+- Local gate: `make && make test`. This is the bar until CI exists.
 - Changelog: `CHANGELOG.md`.
 <!-- workflow:end -->
