@@ -177,3 +177,7 @@ Fixed in a recent version — update and try again.
 ## License
 
 MIT
+
+<p align="center">
+  <a href="https://luinbytes.dev"><img src=".github/luinbytes-88x31.gif" width="88" height="31" alt="luinbytes.dev"></a>
+</p>
